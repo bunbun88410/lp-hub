@@ -54,22 +54,16 @@ h1 .l{font-size:min(52px,11.4vw)}
 .date{display:inline-block;margin-top:14px;background:var(--ink);color:#fff;font-weight:700;font-size:15px;padding:5px 14px;border-radius:999px;transform:skewX(-8deg)}
 .date b{color:var(--yellow)}
 .lead{margin:14px 0 0;font-size:15px}
-.shot{margin:18px 4px 0;border:1px solid #cfd8e6;border-radius:12px;background:#fff;overflow:hidden;box-shadow:0 14px 30px rgba(20,60,140,.16);transform:rotate(-2deg);font-size:12px}
-.shot .bar{display:flex;justify-content:space-between;background:#eef2f8;padding:7px 12px;font-weight:700}
-.shot .bar .t{color:var(--orange)}
-.shot .body{padding:10px 12px}
-.shot .grid{display:grid;grid-template-columns:2fr 1fr 2fr 1fr;gap:4px;margin-top:6px;color:var(--muted);font-size:11px}
-.shot .grid div{height:20px;border:1px solid var(--line);border-radius:3px;background:#fafcff}
-.shot .foot{display:flex;gap:4px;padding:8px 12px;border-top:1px solid var(--line);font-size:11px}
-.shot .foot span{border:1px solid var(--line);border-radius:4px;padding:2px 6px}
-.shot .foot .end{margin-left:auto;background:var(--ink);color:#fff;border-color:var(--ink)}
-.cap{text-align:center;color:var(--muted);font-size:12px;margin:8px 0 0}
 .tags{display:flex;gap:8px;margin-top:20px}
 .tags span{flex:1;position:relative;text-align:center;font-weight:700;font-size:13px;line-height:1.35;padding:6px 6px;transform:skewX(-8deg)}
 .tags span::before,.tags span::after{content:"";position:absolute;top:0;bottom:0;width:7px;border:2px solid var(--ink)}
 .tags span::before{left:0;border-right:0}
 .tags span::after{right:0;border-left:0}
 .tags span b{color:var(--blue)}
+.hero{display:block;width:calc(100% + 36px);max-width:none;height:auto;margin:8px -18px -6px;-webkit-mask-image:linear-gradient(transparent 0,#000 10%);mask-image:linear-gradient(transparent 0,#000 10%)}
+.night{margin:0 0 20px}
+.night img{display:block;width:100%;height:auto;border-radius:12px}
+.night figcaption{text-align:center;font-size:13px;color:var(--muted);margin-top:6px;font-weight:700}
 /* CTA */
 .cta{display:flex;align-items:center;justify-content:center;gap:12px;position:relative;margin:22px auto 0;max-width:380px;padding:10px 48px 12px;border-radius:999px;background:linear-gradient(180deg,var(--orange2),var(--orange));color:#fff;text-decoration:none;box-shadow:0 5px 0 #d45a00,0 10px 18px rgba(255,122,26,.3);text-align:center;flex-direction:column;gap:0;transition:transform .15s}
 .cta:active{transform:translateY(3px);box-shadow:0 2px 0 #d45a00}
@@ -201,14 +195,7 @@ footer a{margin:0 8px}
 <h1><span class="s">簿記 7日間</span><span class="l">ブートキャンプ</span></h1>
 <div class="date num"><b>12/26(土)〜1/1(金)</b>　毎晩20時</div>
 <p class="lead"><span class="nw">年末年始は、</span><span class="nw">ふだんの時間割が</span><span class="nw">崩れやすいですよね。</span><span class="nw">この7日間は、</span><span class="nw">毎晩20時に時間を決めて、</span><span class="nw">本番と同じ形の模試を</span><span class="nw">1回ずつ解き切ります。</span></p>
-<div class="shot" role="img" aria-label="2級・3級の解答画面のイメージ。上に残り時間、下に大問を切り替えるボタンと試験終了のボタン">
-<div class="bar"><span>2級 Day1｜第1問</span><span class="t num">残り 87:42</span></div>
-<div class="body">次の取引について仕訳しなさい。
-<div class="grid"><span>借方科目</span><span>金額</span><span>貸方科目</span><span>金額</span><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-</div>
-<div class="foot"><span>第1問</span><span>第2問</span><span>第3問</span><span>第4問</span><span class="end">試験終了</span></div>
-</div>
-<p class="cap">2級・3級の解答画面（イメージ）</p>
+<img class="hero" src="/assets/bootcamp/fv-run.webp" width="880" height="607" alt="テキストや電卓を持った社会人・学生たちが、前を向いて走っている">
 <div class="tags">
 <span>本番と同じ形の<br><b>模試を6回</b></span>
 <span>2級・3級は<br><b>その場で採点</b></span>
@@ -245,6 +232,7 @@ footer a{margin:0 8px}
 <section class="sec ice">
 <div class="card">
 <div class="center"><span class="label en">ONE NIGHT</span><h2><u>1日の流れ</u></h2></div>
+<figure class="night"><img src="/assets/bootcamp/night-start.webp" width="800" height="800" loading="lazy" alt="自宅の机、リビング、カフェ、キッチンで、それぞれが20時に答案と電卓を前に解き始めている"><figcaption>家でも、カフェでも。20時に同時にスタート</figcaption></figure>
 <div class="tl">
 <div class="st fade"><span class="k num">19:57</span><h3>講師からのメッセージ</h3><p>部屋の画面に、その日の講師からのメッセージが出ます。</p></div>
 <div class="st fade"><span class="k num">20:00</span><h3>一斉スタート</h3><p>その日の問題が開き、時間を計り始めます。1級・2級は90分、3級は60分です。</p></div>
