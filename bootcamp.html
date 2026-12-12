@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
 <title>簿記 7日間ブートキャンプ（12/26〜1/1・1級・2級・3級）｜数字の資格ラボ</title>
-<meta name="description" content="12/26〜1/1の7日間、毎晩20時にみんなで同時に簿記の模試を解きます。2級・3級は画面で解いてその場で採点、1級は紙で解いて講師が翌日12時までに採点。参加費は1級4,980円、2級・3級1,980円。申込は12/24まで。">
+<meta name="description" content="12/26〜12/31の毎晩20時に、みんなで同時に簿記の模試を解きます。1/1は解き直しの日です。2級・3級は画面で解いてその場で採点、1級は紙で解いて講師が翌日12時までに採点。参加費は1級4,980円、2級・3級1,980円。申込は12/24まで。">
 <link rel="canonical" href="https://sujilab.net/bootcamp">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="数字の資格ラボ">
@@ -13,7 +13,12 @@
 <meta property="og:title" content="簿記 7日間ブートキャンプ（12/26〜1/1）｜毎晩20時にみんなで模試">
 <meta property="og:description" content="1級・2級・3級。本番と同じ形の模試を毎晩20時に一斉スタート。申込は12/24まで。">
 <meta property="og:url" content="https://sujilab.net/bootcamp">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://sujilab.net/assets/bootcamp/og-bootcamp-20261212.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="簿記 7日間ブートキャンプ 12/26〜1/1・1級・2級・3級｜みんなで同時に模試を解く。申込は12/24まで">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1565e0">
 <script>
   window.dataLayer=window.dataLayer||[];
@@ -43,7 +48,7 @@ a{color:var(--blue)}
 .who{margin:22px 0 4px;font-weight:900;font-size:16px;transform:skewX(-8deg);transform-origin:left}
 .who b{background:linear-gradient(transparent 62%,var(--yellow) 62%)}
 .bubble{position:absolute;right:10px;top:40px;width:min(124px,29vw);height:min(124px,29vw);border-radius:50%;background:var(--blue);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:12.5px;line-height:1.35;box-shadow:0 6px 16px rgba(21,101,224,.3);transform:rotate(6deg)}
-.bubble::after{content:"";position:absolute;left:22px;bottom:2px;border:12px solid transparent;border-top-color:var(--blue);transform:rotate(30deg)}
+.bubble::after{content:"";position:absolute;left:22px;bottom:2px;border:12px solid transparent;border-top-color:var(--blue);transform:rotate(30deg);z-index:-1}
 .bubble strong{font-family:Inter,sans-serif;font-weight:800;font-size:min(30px,7vw);line-height:1.05;margin:1px 0 4px;color:var(--yellow)}
 .bubble strong small{font-size:15px}
 h1{margin:8px 0 0;font-weight:900;line-height:1.02;letter-spacing:-.02em;transform:skewX(-9deg);transform-origin:left}
@@ -183,6 +188,8 @@ footer a{margin:0 8px}
 .js .fade.in{opacity:1}
 @media (prefers-reduced-motion:reduce){.js .fade{opacity:1;transition:none}}
 @media (max-width:360px){.bubble{font-size:10.5px;top:34px}.who{max-width:calc(100% - 30vw);font-size:15px}.bubble strong{font-size:25px}.tags span{font-size:12px}}
+/* 狭いスマホ：1文字だけの折り返しをなくす */
+@media(max-width:375px){.fixbar .cta{padding-left:36px;padding-right:36px}.fixbar .cta small{font-size:11px}.tags{gap:6px}.tags span{font-size:11px;padding:6px 4px}.tags span::before,.tags span::after{width:5px}}
 </style>
 </head>
 <body>
@@ -194,7 +201,7 @@ footer a{margin:0 8px}
 <div class="bubble" aria-label="2級・3級の参加費は1,980円"><span>2級・3級は</span><strong class="num">1,980<small>円</small></strong><span>1級 4,980円</span></div>
 <h1><span class="s">簿記 7日間</span><span class="l">ブートキャンプ</span></h1>
 <div class="date num"><b>12/26(土)〜1/1(金)</b>　毎晩20時</div>
-<p class="lead"><span class="nw">年末年始は、</span><span class="nw">ふだんの時間割が</span><span class="nw">崩れやすいですよね。</span><span class="nw">この7日間は、</span><span class="nw">毎晩20時に時間を決めて、</span><span class="nw">本番と同じ形の模試を</span><span class="nw">1回ずつ解き切ります。</span></p>
+<p class="lead"><span class="nw">年末年始は、</span><span class="nw">ふだんの時間割が</span><span class="nw">崩れやすいですよね。</span><span class="nw">12/31までの6日間は、</span><span class="nw">毎晩20時に時間を決めて、</span><span class="nw">本番と同じ形の模試を</span><span class="nw">1回ずつ解き切ります。</span><span class="nw">1/1は解き直しの日です。</span></p>
 <img class="hero" src="/assets/bootcamp/fv-run.webp" width="880" height="607" alt="テキストや電卓を持った社会人・学生たちが、前を向いて走っている">
 <div class="tags">
 <span>本番と同じ形の<br><b>模試を6回</b></span>
@@ -236,7 +243,7 @@ footer a{margin:0 8px}
 <div class="tl">
 <div class="st fade"><span class="k num">19:57</span><h3>講師からのメッセージ</h3><p>部屋の画面に、その日の講師からのメッセージが出ます。</p></div>
 <div class="st fade"><span class="k num">20:00</span><h3>一斉スタート</h3><p>その日の問題が開き、時間を計り始めます。1級・2級は90分、3級は60分です。</p></div>
-<div class="st fade"><span class="k">END</span><h3>採点と解説</h3><p>解説と点数の分布（名前は出ません）は、一斉の終わる時刻に開きます。3級は21:00、1級・2級は21:30です。</p></div>
+<div class="st fade"><span class="k">END</span><h3>採点と解説</h3><p>2級・3級の解説と点数の分布（名前は出ません）は、一斉の終わる時刻に開きます。3級は21:00、2級は21:30です。1級の解説は、21:30を過ぎて答案を送ると開きます。分布は、採点が返ってから見られます。</p></div>
 </div>
 <div class="two">
 <div><h3>2級・3級：ネット試験と同じように画面で解く</h3>画面に問題と解答欄が出ます。時間になると自動で提出されて、その場で点数が出ます。パソコンでもスマホでも解けます。</div>
@@ -308,9 +315,9 @@ footer a{margin:0 8px}
 
 <section class="sec gray">
 <div class="center"><span class="label en">FAQ</span><h2><u>よくある質問</u></h2></div>
-<details class="q"><summary>20時に間に合わない日はどうなりますか？</summary><p>部屋の「自分の時間で始める」から、好きな時間に解けます。解説と点数の分布は、その日の一斉が終わる時刻（3級21:00、1級・2級21:30）から見られます。</p></details>
+<details class="q"><summary>20時に間に合わない日はどうなりますか？</summary><p>部屋の「自分の時間で始める」から、好きな時間に解けます。2級・3級の解説と点数の分布は、その日の一斉が終わる時刻（3級21:00、2級21:30）から見られます。1級の解説は21:30を過ぎて答案を送ったあと、分布は採点が返ってから見られます。</p></details>
 <details class="q"><summary>必要なものは何ですか？</summary><p>電卓とメモ用紙です。2級・3級はパソコンかスマホで解きます。1級は問題冊子と答案用紙を印刷して紙で解き、答案をスマホで撮って送ります。</p></details>
-<details class="q"><summary>2級・3級の画面は、ネット試験の練習になりますか？</summary><p>大問を切り替えるボタン、残り時間、仕訳の入力欄の並びを、ネット試験の画面に寄せて作っています。パソコンで開くと、問題と解答欄が左右に並びます。</p></details>
+<details class="q"><summary>2級・3級の画面は、ネット試験の練習になりますか？</summary><p>大問を切り替えるボタン、残り時間、仕訳の入力欄の並びを、ネット試験の画面に寄せて作っています。パソコンで開くと、第2問からは問題と解答欄が左右に並びます。</p></details>
 <details class="q"><summary>アカウントの登録は要りますか？</summary><p>要りません。LINEに届くURLから、そのまま部屋に入れます。</p></details>
 <details class="q"><summary>1級の採点は、どう返ってきますか？</summary><p>答案を送った翌日の12時までに、部屋の画面に点数と科目ごとの点、講師のコメントが出ます。</p></details>
 </section>
