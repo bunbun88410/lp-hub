@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
 <title>簿記 7日間ブートキャンプ（12/26〜1/1・1級・2級・3級）｜数字の資格ラボ</title>
-<meta name="description" content="12/26〜12/31の毎晩20時に、みんなで同時に簿記の模試を解きます。1/1は解き直しの日です。2級・3級は画面で解いてその場で採点、1級は紙で解いて講師が翌日12時までに採点。参加費は1級4,980円、2級・3級1,980円。申込は12/24まで。">
+<meta name="description" content="12/26〜12/31の毎晩20時に、みんなで簿記の模試を解きます。1/1は解き直しの日。参加者は受講生サイトを7日間体験でき、同じ級の合格伴走に進む場合は参加費を全額差し引きます。無料面談も受付中。申込は12/24まで。">
 <link rel="canonical" href="https://sujilab.net/bootcamp">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="数字の資格ラボ">
@@ -77,6 +77,8 @@ h1 .l{font-size:min(52px,11.4vw)}
 .cta b{font-size:18px;font-weight:900;letter-spacing:.02em}
 .cta::after{content:"›";position:absolute;right:14px;top:50%;transform:translateY(-52%);width:26px;height:26px;border-radius:50%;background:#fff;color:var(--orange);font-weight:900;font-size:20px;line-height:24px;text-align:center}
 .price-line{text-align:center;font-size:13px;color:var(--muted);margin:12px 0 0}
+.benefit-link{text-align:center;margin:8px 0 0;font-size:14px;font-weight:700}
+.benefit-link a{color:var(--blue);text-underline-offset:3px}
 /* sections */
 .sec{padding:34px 16px}
 .sec.cream{background:var(--cream)}
@@ -145,6 +147,12 @@ td:first-child{font-weight:700;white-space:nowrap;font-size:12px}
 .plan .cta b{font-size:17px}
 .deadline{text-align:center;font-size:13.5px;margin:16px 0 0}
 .free{margin-top:12px;background:var(--lemon);border-radius:12px;padding:12px 14px;font-size:14px;text-align:center}
+.benefits{scroll-margin-top:16px;margin-top:24px}
+.benefits h3{font-size:17px}
+.benefits ul{padding-left:1.25rem;margin:12px 0;display:grid;gap:10px}
+.benefits li p,.benefits .benefit-note{margin:4px 0 0;font-size:14px}
+.benefit-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.benefit-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border:1px solid var(--blue);border-radius:8px;color:var(--blue);background:#fff;font-size:14px;font-weight:700;text-align:center}
 /* flow */
 .fl{position:relative;margin-top:4px}
 .fl::before{content:"";position:absolute;left:14px;top:14px;bottom:20px;width:2px;background:#f5d64a}
@@ -211,6 +219,7 @@ footer a{margin:0 8px}
 </div>
 <a class="cta" href="#plans"><small>申込は12/24（木）まで</small><b>級を選んで申し込む</b></a>
 <p class="price-line num"><span class="nw">参加費：1級 4,980円／</span><span class="nw">2級・3級 1,980円</span><span class="nw">（合格伴走の受講生は無料）</span></p>
+<p class="benefit-link"><a href="#benefits">受講生サイト7日間体験・参加費の全額充当・無料面談</a></p>
 </section>
 
 <section class="sec cream">
@@ -296,6 +305,20 @@ footer a{margin:0 8px}
 </div>
 <p class="deadline num">申込は12/24（木）まで。お支払いはクレジットカード（Stripe）です。</p>
 <div class="free">合格伴走の受講生は無料です。簿記ラボのLINEで「ブートキャンプ」とひとこと送ってください。</div>
+<section class="card benefits" id="benefits" aria-labelledby="benefits-h">
+<h3 id="benefits-h">ブートキャンプのあとも、勉強を続けたい方へ</h3>
+<ul>
+<li><strong>受講生サイトを7日間体験</strong><p>終了後、参加した級の講義・問題集・AI相談を7日間使えます。体験を希望する方にログインと利用期間をご案内します。</p></li>
+<li><strong>合格伴走に進むなら、参加費を全額差し引きます</strong><p>同じ級の合格伴走を申し込むと、支払った参加費を一度、伴走料金から差し引きます。合格伴走には、学習計画づくり、学習記録の確認、面談、講師へのLINE質問も含まれます。</p></li>
+<li><strong>無料で30分のZoom面談</strong><p>いまの勉強の状況を聞いて、次に何をするか一緒に考えます。申込前でも、参加後でも相談できます。カメラはオフでも大丈夫です。</p></li>
+</ul>
+<p class="benefit-note">サイト体験・参加費の充当は、参加費をお支払いの方が対象です。決済後にLINEを連携し、同じトークに「ブートキャンプ特典 希望」と、希望する内容（体験・充当）を送ってください。充当を希望する方には、合格伴走を決済する前に差額とお支払い方法をご案内します。</p>
+<p class="benefit-note">無料面談は、簿記ラボLINEに「無料面談 希望」と受験する級を送ってください。</p>
+<div class="benefit-actions">
+<a href="https://lin.ee/wDWTB5b">簿記ラボLINEで特典を申し込む</a>
+<a href="/boki#consult">無料面談の窓口へ</a>
+</div>
+</section>
 </section>
 
 <section class="sec">
@@ -303,13 +326,13 @@ footer a{margin:0 8px}
 <div class="center"><span class="label en">FLOW</span><h2>申し込みから<br><u>当日までの流れ</u></h2></div>
 <div class="fl">
 <div class="fs fade"><span class="n num">01</span><h3>級を選んで支払う</h3><p>上の参加費のボタンから、カードで支払います。</p></div>
-<div class="fs fade"><span class="n num">02</span><h3>LINEとつなぐ</h3><p>支払いのあとの画面に「連携」で始まるコードが出ます。それを簿記ラボのLINEに送ると、申し込みとLINEがつながります。</p></div>
+<div class="fs fade"><span class="n num">02</span><h3>LINEとつなぐ</h3><p>支払いのあとの画面に「連携」で始まるコードが出ます。それを簿記ラボのLINEに送ると、申し込みとLINEがつながります。<a href="#benefits">参加後の特典</a>も同じトークから申し込めます。</p></div>
 <div class="fs fade"><span class="n num">03</span><h3>部屋のURLが届く</h3><p>期間中は毎日夕方、その日の部屋のURLがLINEに届きます。1級の方には、12/25の夕方に印刷の案内も届きます。</p></div>
 <div class="fs fade"><span class="n num">04</span><h3>20時にスタート</h3><p>電卓とメモ用紙を用意して、部屋を開いておくだけです。</p></div>
 </div>
 <div class="checks">
 <p>年末の予定が入っている日は、その日だけ自分の時間で解いても大丈夫です。</p>
-<p>アカウントの登録は要りません。LINEに届くURLから、そのまま部屋に入れます。</p>
+<p>模試の部屋はアカウント登録なしで、LINEに届くURLから入れます。受講生サイトの体験にはログインが必要です。</p>
 </div>
 </div>
 </section>
@@ -320,7 +343,7 @@ footer a{margin:0 8px}
 <details class="q"><summary>20時に間に合わない日はどうなりますか？</summary><p>部屋の「自分の時間で始める」から、好きな時間に解けます。2級・3級の解説と点数の分布は、その日の一斉が終わる時刻（3級21:00、2級21:30）から見られます。1級の解説は、答案を送ったあと、21:30から見られます。分布は、採点が返ってから見られます。</p></details>
 <details class="q"><summary>必要なものは何ですか？</summary><p>電卓とメモ用紙です。2級・3級はパソコンかスマホで解きます。1級は問題冊子と答案用紙を印刷して紙で解き、答案をスマホで撮って送ります。</p></details>
 <details class="q"><summary>2級・3級の画面は、ネット試験の練習になりますか？</summary><p>大問を切り替えるボタン、残り時間、仕訳の入力欄の並びを、ネット試験の画面に寄せて作っています。パソコンで開くと、第2問からは問題と解答欄が左右に並びます。</p></details>
-<details class="q"><summary>アカウントの登録は要りますか？</summary><p>要りません。LINEに届くURLから、そのまま部屋に入れます。</p></details>
+<details class="q"><summary>アカウントの登録は要りますか？</summary><p>模試はLINEに届くURLから、そのまま部屋に入れます。受講生サイトの7日間体験を希望する方には、ログイン方法を別途ご案内します。</p></details>
 <details class="q"><summary>1級の採点は、どう返ってきますか？</summary><p>答案を送った翌日の12時までに、部屋の画面に点数と科目ごとの点、講師のコメントが出ます。</p></details>
 </section>
 
