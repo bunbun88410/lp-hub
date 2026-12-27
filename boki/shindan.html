@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>簿記の勉強タイプ診断｜簿記ラボ</title>
+<title>簿記の勉強タイプ診断｜簿記ラボプラス</title>
 <meta name="description" content="10問・約2分。あなたの勉強が止まりやすい理由と、合う進め方が分かります。">
 <style>
 :root{--ac:#c0702a;--ink:#3a332a;--sub:#8a7a62;--bg:#faf6ef;--card:#fff;--line:#e3dccf}
@@ -39,7 +39,7 @@ h1{font-size:24px;line-height:1.5;margin:0 0 12px}
 </head>
 <body>
 <main class="wrap">
-  <p class="brand">簿記ラボ</p>
+  <p class="brand">簿記ラボプラス</p>
 
   <section id="start">
     <h1>簿記の勉強タイプ診断</h1>
@@ -148,7 +148,7 @@ const T = {
       support: "毎日の記録を一緒に見ながら、小さく進めます。できていない日も、見ている人がいます。",
       me: "学歴も取り柄もなく、毎日のように怒られていた会社員でした。そこから1級に挑戦して、3回落ちて、4回目で合格しました。"},
   7: {name: "考え方が近いタイプ",
-      about: "合格に大事なのは才能より、続けられる仕組みと量だと感じているタイプです。簿記ラボの伴走と、考え方がとても近いです。",
+      about: "合格に大事なのは才能より、続けられる仕組みと量だと感じているタイプです。簿記ラボプラスの伴走と、考え方がとても近いです。",
       support: "あなたの生活に合う量を一緒に決めて、毎日の確認・月1回の面談・LINE質問で、続く形を作ります。",
       me: "僕も、もしダメなら5回でも6回でも受けるつもりでいました。落ちても、また受ければいいと思っています。"}
 };
@@ -200,7 +200,7 @@ function result(){
     add("p", "fit", total >= 6 ? "伴走との相性　◎ とても合っています" : "伴走との相性　○ 合っています");
     add("p", "", t.about);
     const box = add("div", "box", "");
-    const h = document.createElement("h3"); h.textContent = "簿記ラボの伴走なら"; box.appendChild(h);
+    const h = document.createElement("h3"); h.textContent = "簿記ラボプラスの伴走なら"; box.appendChild(h);
     const p = document.createElement("p"); p.textContent = t.support; box.appendChild(p);
     const me = add("div", "me", "");
     const f = document.createElement("img"); f.className = "face"; f.alt = "ぶんぶん"; f.src = "/assets/minibunbun-chibi.png"; me.appendChild(f);
